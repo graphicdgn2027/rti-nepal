@@ -1,0 +1,92 @@
+{
+  "brand": {
+    "blue": "#1C417D",
+    "red": "#ED1E29",
+    "navy": "#10294F",
+    "text": "#172B46",
+    "muted": "#637186",
+    "divider": "#E4EAF0",
+    "surface": "#FFFFFF",
+    "sectionBackground": "#F5F7F9",
+    "heroHeading": "#111F35",
+    "heroHeadingSecondary": "#616B7B"
+  },
+  "type": {
+    "headingFamily": [
+      "Manrope",
+      "Arial",
+      "sans-serif"
+    ],
+    "bodyFamily": [
+      "Inter",
+      "Arial",
+      "sans-serif"
+    ],
+    "hero": {
+      "desktopSize": "clamp(48px, 4.5vw, 64px)",
+      "mobileSize": "clamp(36px, 10.5vw, 53px)",
+      "weight": 750,
+      "lineHeight": 1.085,
+      "mobileLineHeight": 1.08,
+      "letterSpacing": "-0.056em"
+    },
+    "body": {
+      "size": "16px",
+      "lineHeight": 1.7
+    }
+  },
+  "layout": {
+    "containerMax": "1280px",
+    "heroMax": "1120px",
+    "heroMediaMax": "1100px",
+    "mobileMax": "600px",
+    "tabletMax": "900px",
+    "bentoColumns": 12,
+    "bentoSpans": [
+      7,
+      5,
+      4,
+      4,
+      4
+    ],
+    "gap": {
+      "desktop": "16px",
+      "mobile": "12px"
+    },
+    "bentoPadding": {
+      "desktop": "28px",
+      "mobile": "24px"
+    }
+  },
+  "radii": {
+    "brandCard": "20px",
+    "bentoCard": "22px",
+    "productFeature": "24px",
+    "heroFrame": "30px",
+    "heroFrameMobile": "21px",
+    "pill": "999px"
+  },
+  "actions": {
+    "defaultMinHeight": "54px",
+    "defaultDisc": "41px",
+    "mobileHeroMinHeight": "43px",
+    "mobileHeroDisc": "31px",
+    "pressedScale": 0.98,
+    "disabledOpacity": 0.55
+  },
+  "motion": {
+    "standard": "cubic-bezier(0.22, 1, 0.36, 1)",
+    "exit": "cubic-bezier(0.4, 0, 1, 1)",
+    "micro": "200ms",
+    "buttonLabel": "240ms",
+    "card": "300ms",
+    "scrollReveal": "650ms",
+    "heroHeadline": "800ms",
+    "heroFrame": "900ms",
+    "sceneSwitch": "800ms",
+    "caption": "390ms",
+    "staggerDesktop": "85ms",
+    "staggerMobile": "55ms",
+    "revealThreshold": 0.16
+  }
+}

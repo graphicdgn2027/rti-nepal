@@ -1,0 +1,58 @@
+export const expertiseCards = [
+  {
+    id: 'auto',
+    cardClass: 'bento-auto',
+    kicker: 'ON THE ROAD',
+    title: 'Automotive & Commercial\nVehicle Lubricants',
+    description: 'Lubricants for vehicles and commercial applications.',
+    detailText: 'Explore trusted lubricant brands for automotive and commercial needs.',
+    links: [
+      { href: '#mobil', label: 'Mobil lubricants' },
+      { href: '#ipol', label: 'IPOL lubricants' },
+    ],
+    hasAutoArt: true,
+  },
+  {
+    id: 'industrial',
+    cardClass: 'bento-industrial',
+    kicker: 'AT WORK',
+    title: 'Industrial & Aviation\nLubricants',
+    description: 'Solutions for demanding industrial and specialized applications.',
+    detailText: 'Learn about lubricant solutions for industrial and specialized applications.',
+    links: [
+      { href: '#mobil', label: 'Mobil lubricants' },
+      { href: '#ipol', label: 'IPOL lubricants' },
+    ],
+    hasIndustrialArt: true,
+  },
+  {
+    id: 'lubrication',
+    cardClass: 'bento-lubrication',
+    kicker: 'EVERYDAY PERFORMANCE',
+    title: 'Lubrication Products\n& Solutions',
+    description: 'Supporting a broad range of lubrication needs.',
+    detailText: 'Explore our lubricant portfolio and speak with our team about your requirements.',
+    links: [{ href: '#products', label: 'View portfolio' }],
+  },
+  {
+    id: 'energy',
+    cardClass: 'bento-energy',
+    kicker: 'STORED ENERGY',
+    title: 'Lithium Batteries\n& Inverters',
+    description: 'Energy storage and inverter solutions for changing needs.',
+    detailText: 'Find out more about battery and power solutions from Eastman.',
+    links: [{ href: '#eastman', label: 'Explore Eastman' }],
+  },
+  {
+    id: 'backup',
+    cardClass: 'bento-backup',
+    kicker: "READY FOR WHAT'S NEXT",
+    title: 'Power-Backup\nSolutions',
+    description: 'Power solutions for residential and commercial use.',
+    detailText: 'Discover battery and power-backup solutions for homes and businesses.',
+    links: [
+      { href: '#eastman', label: 'Explore Eastman' },
+      { href: '#contact', label: 'Talk to our team' },
+    ],
+  },
+];

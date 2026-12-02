@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Button } from '../ui/Button';
 import { MapPin, Mail, Phone, MessageCircle, ArrowUpRight, Copy, Check } from 'lucide-react';
+import { contactInfo } from '../../data/contact';
 
 export function PartnershipContact() {
   const [copiedType, setCopiedType] = useState(null);
@@ -14,8 +15,7 @@ export function PartnershipContact() {
 
   return (
     <section id="partnership" className="partnership-wrap shell">
-      <div id="contact" className="partnership">
-
+      <div className="partnership">
         {/* Left Column */}
         <div className="partnership-content">
           <p className="eyebrow light">
@@ -38,11 +38,11 @@ export function PartnershipContact() {
           </p>
 
           <div className="actions">
-            <Button variant="white" href="mailto:info@rtinepal.com?subject=Partnership%20inquiry">
+            <Button variant="white" href={`mailto:${contactInfo.email}?subject=Partnership%20inquiry`}>
               Partner With Us
             </Button>
-            <Button variant="outline" href="mailto:info@rtinepal.com">
-              Contact Us
+            <Button variant="outline" href="#/contact-us">
+              Contact &amp; Map
             </Button>
             <Button
               variant="outline"
@@ -65,14 +65,16 @@ export function PartnershipContact() {
                   className="whatsapp-dismiss"
                   onClick={() => setShowWhatsAppModal(false)}
                   aria-label="Dismiss"
-                >×</button>
+                >
+                  ×
+                </button>
               </div>
               <p className="whatsapp-desc">
                 Chat with our team directly on WhatsApp or copy the number to call.
               </p>
               <div className="whatsapp-row">
                 <a
-                  href="https://wa.me/97715361050"
+                  href={contactInfo.whatsappHref}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="wa-cta-link"
@@ -82,11 +84,17 @@ export function PartnershipContact() {
                 <button
                   type="button"
                   className="wa-copy-btn"
-                  onClick={() => handleCopy('+977 1 5361050', 'whatsapp')}
+                  onClick={() => handleCopy(contactInfo.phone, 'whatsapp')}
                 >
-                  {copiedType === 'whatsapp'
-                    ? <><Check size={12} /> Copied</>
-                    : <><Copy size={12} /> Copy number</>}
+                  {copiedType === 'whatsapp' ? (
+                    <>
+                      <Check size={12} /> Copied
+                    </>
+                  ) : (
+                    <>
+                      <Copy size={12} /> Copy number
+                    </>
+                  )}
                 </button>
               </div>
             </div>
@@ -96,51 +104,75 @@ export function PartnershipContact() {
         {/* Right Column – Contact Card */}
         <div className="pcc-card">
           <div className="pcc-row">
-            <span className="pcc-icon"><MapPin size={17} /></span>
+            <span className="pcc-icon">
+              <MapPin size={17} />
+            </span>
             <div className="pcc-info">
               <span className="pcc-label">VISIT US</span>
-              <p className="pcc-value">4th Floor, BNJ Tower<br />Tripureshwor, Kathmandu, Nepal</p>
+              <p className="pcc-value">
+                {contactInfo.addressLine1}
+                <br />
+                {contactInfo.addressLine2}
+              </p>
               <a
-                href="https://maps.google.com/?q=Tripureshwor+Kathmandu+Nepal"
+                href={contactInfo.mapsLink}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="pcc-sublink"
-              >View on Google Maps <ArrowUpRight size={11} /></a>
+              >
+                View on Google Maps <ArrowUpRight size={11} />
+              </a>
             </div>
           </div>
 
           <div className="pcc-row">
-            <span className="pcc-icon"><Mail size={17} /></span>
+            <span className="pcc-icon">
+              <Mail size={17} />
+            </span>
             <div className="pcc-info">
               <span className="pcc-label">EMAIL US</span>
               <p className="pcc-value">
-                <a href="mailto:info@rtinepal.com" className="pcc-link">info@rtinepal.com</a>
+                <a href={`mailto:${contactInfo.email}`} className="pcc-link">
+                  {contactInfo.email}
+                </a>
               </p>
               <button
                 type="button"
                 className="pcc-copy"
-                onClick={() => handleCopy('info@rtinepal.com', 'email')}
+                onClick={() => handleCopy(contactInfo.email, 'email')}
               >
-                {copiedType === 'email'
-                  ? <><Check size={11} /> Copied</>
-                  : <><Copy size={11} /> Copy address</>}
+                {copiedType === 'email' ? (
+                  <>
+                    <Check size={11} /> Copied
+                  </>
+                ) : (
+                  <>
+                    <Copy size={11} /> Copy address
+                  </>
+                )}
               </button>
             </div>
           </div>
 
           <div className="pcc-row pcc-row--last">
-            <span className="pcc-icon"><Phone size={17} /></span>
+            <span className="pcc-icon">
+              <Phone size={17} />
+            </span>
             <div className="pcc-info">
               <span className="pcc-label">CALL US</span>
               <p className="pcc-value">
-                <a href="tel:+97715361050" className="pcc-link">+977 1 5361050</a>
+                <a href={contactInfo.phoneHref} className="pcc-link">
+                  {contactInfo.phone}
+                </a>
               </p>
-              <span className="pcc-hours">Sun-Fri, 10:00AM -6:00 PM NPT</span>
+              <span className="pcc-hours">{contactInfo.hours}</span>
             </div>
           </div>
         </div>
 
-        <div className="partner-mark" aria-hidden="true">R<span>.</span></div>
+        <div className="partner-mark" aria-hidden="true">
+          R<span>.</span>
+        </div>
       </div>
     </section>
   );

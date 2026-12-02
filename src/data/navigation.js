@@ -4,7 +4,7 @@ export const navLinks = [
   { href: '#brands', label: 'Our Brands' },
   { href: '#products', label: 'Products' },
   { href: '#partnership', label: 'Dealer Network' },
-  { href: '#contact', label: 'Contact' },
+  { href: '#/contact-us', label: 'Contact' },
 ];
 
 export const footerSections = {
@@ -15,7 +15,7 @@ export const footerSections = {
     { href: '#partnership', label: 'Dealer Network' },
   ],
   connect: [
-    { href: '#contact', label: 'Contact Information' },
+    { href: '#/contact-us', label: 'Contact & Office Map' },
     { href: 'mailto:info@rtinepal.com?subject=Privacy%20policy%20inquiry', label: 'Privacy Policy' },
     { href: 'https://np.linkedin.com/company/rtipl', label: 'LinkedIn', external: true },
   ],

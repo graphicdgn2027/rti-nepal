@@ -44,6 +44,7 @@ export const products = [
       {
         name: 'Mobil 1 & Mobil Super Car Engine Oils',
         category: 'Car Engine Oils',
+        segments: ['Car Engine Oils'],
         specs: 'Mobil 1 FS 0W-40, x1 5W-30, Mobil Super 3000 5W-40',
         description: 'Full synthetic and synthetic-technology motor oils engineered for engine cleanliness, wear protection, and fuel economy.',
         packSizes: '1L, 4L, 5L',
@@ -51,6 +52,7 @@ export const products = [
       {
         name: 'Mobil Super Moto & 1 Racing 4T',
         category: 'Motorcycle & Scooter Oils',
+        segments: ['Motorcycle & Scooter Oils'],
         specs: 'Mobil 1 Racing 4T 10W-40, Super Moto 10W-30 / 20W-40',
         description: 'Formulated for two-wheelers to deliver clean engines, smooth clutch engagement, and reliable daily protection.',
         packSizes: '800ml, 1L',
@@ -58,6 +60,7 @@ export const products = [
       {
         name: 'Mobil Delvac & Mobil Delvac 1',
         category: 'Commercial & Heavy-Duty',
+        segments: ['Commercial & Heavy-Duty'],
         specs: 'Delvac 1, Delvac Modern / MX 15W-40, Legend 20W-50',
         description: 'Heavy-duty diesel engine oils, transmission fluids, and gear oils built for severe commercial and off-highway fleets.',
         packSizes: '5L, 20L Pail, 208L Drum',
@@ -65,6 +68,7 @@ export const products = [
       {
         name: 'Mobil SHC, DTE & Industrial Greases',
         category: 'Industrial Lubricants',
+        segments: ['Industrial Lubricants'],
         specs: 'Mobil SHC, DTE Series, Mobilith SHC, Mobilux EP',
         description: 'Specialized synthetic and mineral industrial oils and greases for manufacturing, power generation, and mining.',
         packSizes: '20L Pail, 208L Drum',
@@ -131,6 +135,7 @@ export const products = [
       {
         name: 'IPOL Syncro Heavy Duty Diesel',
         category: 'Trucks, Tippers & Buses',
+        segments: ['Automotive & Commercial Fleets', 'Construction & Mining'],
         specs: '15W-40 CH-4, CI-4, 20W-50',
         description: 'Multi-grade heavy diesel engine oil providing long engine life, high soot-handling capacity, and protection against bore polishing.',
         packSizes: '5L, 10L, 20L, 210L Drum',
@@ -138,6 +143,7 @@ export const products = [
       {
         name: 'IPOL Industrial Gear & Hydraulic Fluids',
         category: 'Factory Machinery & Hydel Plants',
+        segments: ['Manufacturing & Metalworking', 'Hydropower & Agriculture'],
         specs: 'Hydraulic AW 32/46/68, Gear Oil EP 90/140/320',
         description: 'Anti-wear hydraulic fluids and extreme-pressure gear oils ensuring uninterrupted run times in manufacturing presses and rotating machinery.',
         packSizes: '20L, 210L Drum',
@@ -145,6 +151,7 @@ export const products = [
       {
         name: 'IPOL Metalworking & Cutting Fluids',
         category: 'Machining, Turning & Tooling',
+        segments: ['Manufacturing & Metalworking'],
         specs: 'Soluble Cutting Oils, Neat Oils',
         description: 'Bio-stable water-soluble cutting oils that cool workpiece surfaces, extend cutter tool life, and inhibit rust on finished parts.',
         packSizes: '20L, 210L Drum',
@@ -152,6 +159,7 @@ export const products = [
       {
         name: 'IPOL Multi-Purpose & AP Greases',
         category: 'Chassis, Bearings & Bushings',
+        segments: ['Automotive & Commercial Fleets', 'Construction & Mining', 'Hydropower & Agriculture'],
         specs: 'AP3 Lithium, EP2 Heavy Duty, High Temp Red',
         description: 'Water-washout resistant wheel bearing and chassis greases that retain buttery consistency even on submerged unpaved trails.',
         packSizes: '500g, 1kg, 5kg, 18kg Pail',
@@ -218,6 +226,7 @@ export const products = [
       {
         name: 'Eastman Tall Tubular Inverter Batteries',
         category: 'Homes, Apartments & Small Offices',
+        segments: ['Residential Power Backup', 'Commercial Offices & Retail'],
         specs: '150Ah, 180Ah, 200Ah, 220Ah (12V)',
         description: 'Heavy-duty tall tubular batteries providing long hours of uncompromised power during grid fluctuations and scheduled power shutdowns.',
         packSizes: '12V Monobloc Units with Trolley Accessories',
@@ -225,6 +234,7 @@ export const products = [
       {
         name: 'Eastman Solar Tubular Gel & Deep Cycle',
         category: 'Off-Grid & Hybrid Solar Installations',
+        segments: ['Solar Photovoltaic Storage', 'Residential Power Backup'],
         specs: '100Ah, 150Ah, 200Ah Solar C10 Rated',
         description: 'C10 rated batteries specially engineered to absorb rapid solar charge cycles and deliver steady current throughout night hours.',
         packSizes: '12V Sealed / Low Maintenance C10',
@@ -232,6 +242,7 @@ export const products = [
       {
         name: 'Eastman Lithium-Ion Energy Storage (LFP)',
         category: 'Next-Gen Commercial & Telecom Sites',
+        segments: ['Telecom & Industrial UPS', 'Commercial Offices & Retail', 'Solar Photovoltaic Storage'],
         specs: '48V 100Ah / 200Ah Wall & Rack Mount',
         description: 'High-density Lithium Iron Phosphate (LiFePO4) storage with 4000+ cycle life, built-in intelligent BMS, and 1-hour fast recharge capability.',
         packSizes: 'Modular 4.8kWh to 10kWh Stackable Enclosures',
@@ -239,6 +250,7 @@ export const products = [
       {
         name: 'Eastman SMF VRLA Industrial Batteries',
         category: 'Online UPS, Data Centers & Banking ATMs',
+        segments: ['Telecom & Industrial UPS', 'Commercial Offices & Retail'],
         specs: '12V 26Ah, 42Ah, 65Ah, 100Ah, 150Ah',
         description: 'Completely sealed, maintenance-free lead acid batteries designed for instant high-rate discharge in critical data infrastructure.',
         packSizes: 'Compact flame-retardant ABS Casing',
@@ -305,6 +317,7 @@ export const products = [
       {
         name: 'Volta Platinum Maintenance Free (MF)',
         category: 'Passenger Cars & Crossover Sedans',
+        segments: ['Passenger Cars & Hatchbacks', 'SUVs, 4x4s & Pickup Trucks'],
         specs: '35Ah, 45Ah, 55Ah, 65Ah (DIN & JIS sizes)',
         description: 'Factory sealed zero-maintenance battery with integrated flame arrestor, designed for modern family sedans, hatchbacks, and compact SUVs.',
         packSizes: 'JIS 38B20L, 55D23L, DIN 44, DIN 60',
@@ -312,6 +325,7 @@ export const products = [
       {
         name: 'Volta Heavy-Duty Commercial (HD)',
         category: 'Commercial Trucks, Tipper Trucks & Highway Buses',
+        segments: ['Commercial Trucks, Buses & Tractors', 'SUVs, 4x4s & Pickup Trucks'],
         specs: '100Ah, 120Ah, 150Ah, 180Ah, 200Ah',
         description: 'Ultra-durable commercial workhorse battery with thick cast plates, engineered to power high-draw starter motors and aux cabin electronics.',
         packSizes: 'N100, N120, N150, N200 Commercial Casings',
@@ -319,6 +333,7 @@ export const products = [
       {
         name: 'Volta Agro-Power Tractor Series',
         category: 'Agricultural Tractors & Farm Machinery',
+        segments: ['Commercial Trucks, Buses & Tractors'],
         specs: '75Ah, 88Ah, 90Ah High Torque',
         description: 'High-torque starting power with anti-sulfation additives, purpose-built for farm tractors operating in dusty fields and seasonal work schedules.',
         packSizes: 'Reinforced polypropylene tractor cases',
@@ -326,6 +341,7 @@ export const products = [
       {
         name: 'Volta Moto-Power Two-Wheeler Range',
         category: 'Motorcycles, Dirt Bikes & Scooters',
+        segments: ['Motorcycles & Scooters'],
         specs: '2.5Ah, 4Ah, 5Ah, 7Ah, 9Ah VRLA AGM',
         description: 'Spill-proof Absorbed Glass Mat (AGM) motorcycle batteries providing quick ignition and superior handling on rugged dirt tracks.',
         packSizes: 'YTX4L-BS, YTX5L-BS, YTX7A-BS, YTX9-BS',

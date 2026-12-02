@@ -190,8 +190,8 @@ export function AboutPage({ onBack }) {
               <p>
                 Connect with our team for authorized dealership, fleet supply, or commercial partnerships across Nepal.
               </p>
-              <a href="#contact" className="about-partner-link">
-                <span>Get in touch</span>
+              <a href="#/contact-us" className="about-partner-link">
+                <span>Contact details &amp; map</span>
                 <ArrowRight size={14} className="partner-arrow" />
               </a>
             </div>

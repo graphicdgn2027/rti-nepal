@@ -12,11 +12,11 @@ import { Expertise } from './components/sections/Expertise';
 import { OurBrands } from './components/sections/OurBrands';
 import { Products } from './components/sections/Products';
 import { PartnershipContact } from './components/sections/PartnershipContact';
-import { ProductPage } from './components/sections/ProductPage';
-import { BrandPage } from './components/sections/BrandPage';
+import { PortfolioDetailPage } from './components/sections/PortfolioDetailPage';
 import { AboutPage } from './components/sections/AboutPage';
+import { ContactPage } from './components/sections/ContactPage';
 
-const SECTIONS = ['home', 'brands', 'about', 'products', 'expertise', 'partnership', 'contact'];
+const SECTIONS = ['home', 'brands', 'about', 'products', 'expertise', 'partnership'];
 
 export default function App() {
   const { progress, isScrolled } = useScrollProgress();
@@ -40,24 +40,25 @@ export default function App() {
             ? 'brands'
             : route.kind === 'about'
             ? 'about'
+            : route.kind === 'contact'
+            ? 'contact'
             : activeSection
         }
         isScrolled={isScrolled}
       />
 
       <main id="main">
-        {route.kind === 'product' ? (
-          <ProductPage
-            product={route.product}
-            onBack={() => navigateTo('products')}
-          />
-        ) : route.kind === 'brand' ? (
-          <BrandPage
+        {isDetailPage ? (
+          <PortfolioDetailPage
+            item={route.product}
             brand={route.brand}
-            onBack={() => navigateTo('brands')}
+            entryFrom={route.kind === 'brand' ? 'brands' : 'products'}
+            onBack={() => navigateTo(route.kind === 'brand' ? 'brands' : 'products')}
           />
         ) : route.kind === 'about' ? (
           <AboutPage onBack={() => navigateTo('about')} />
+        ) : route.kind === 'contact' ? (
+          <ContactPage onBack={() => navigateTo('home')} />
         ) : (
           <>
             <Hero />

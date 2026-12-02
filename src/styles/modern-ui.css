@@ -332,6 +332,423 @@
   .partner-mark { display: none; }
 }
 
+/* ── Contact Details + Map Card ─────────────────────────── */
+.contact-location-card {
+  margin-top: 32px;
+  background: var(--white);
+  border: 1px solid #e2eaf3;
+  border-radius: 24px;
+  padding: 44px;
+  display: grid;
+  grid-template-columns: 1fr 1.08fr;
+  gap: 44px;
+  align-items: stretch;
+  box-shadow: 0 18px 44px -16px rgba(16, 41, 79, 0.10);
+}
+
+.contact-details-panel {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-details-panel .eyebrow {
+  margin-bottom: 12px;
+}
+
+.contact-details-panel h3 {
+  font-family: Manrope, Arial, sans-serif;
+  font-size: clamp(26px, 2.8vw, 34px);
+  font-weight: 800;
+  color: var(--navy);
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+  margin: 0 0 10px;
+}
+
+.contact-details-panel h3 em {
+  font-style: normal;
+  color: var(--blue);
+}
+
+.contact-details-lead {
+  font-size: 14.5px;
+  color: var(--muted);
+  line-height: 1.6;
+  margin: 0 0 24px;
+  max-width: 500px;
+}
+
+.contact-detail-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 26px;
+}
+
+.contact-detail-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--line);
+}
+
+.contact-detail-item:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.contact-detail-icon {
+  flex: 0 0 38px;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: #f2f6fb;
+  color: var(--blue);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 2px;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.contact-detail-item:hover .contact-detail-icon {
+  background: var(--blue);
+  color: var(--white);
+}
+
+.contact-detail-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.contact-detail-label {
+  display: block;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.13em;
+  color: var(--muted);
+  margin-bottom: 3px;
+  text-transform: uppercase;
+}
+
+.contact-detail-body strong {
+  display: block;
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 2px;
+}
+
+.contact-detail-body p {
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--text);
+  margin: 0 0 5px;
+  line-height: 1.45;
+}
+
+.contact-inline-actions {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.contact-action-sep {
+  color: #cbd5e1;
+  font-weight: 700;
+}
+
+.contact-detail-note {
+  display: block;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+
+.contact-actions-bar {
+  margin-top: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.contact-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--blue);
+  color: var(--white);
+  border-radius: 10px;
+  padding: 12px 20px;
+  font-size: 13.5px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 8px 18px -6px rgba(28, 65, 125, 0.35);
+}
+
+.contact-btn-primary:hover {
+  background: var(--navy);
+  transform: translateY(-2px);
+}
+
+.contact-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #f5f8fc;
+  color: var(--navy);
+  border: 1px solid #d5e0ec;
+  border-radius: 10px;
+  padding: 12px 18px;
+  font-size: 13.5px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.contact-btn-secondary:hover {
+  border-color: var(--blue);
+  color: var(--blue);
+  transform: translateY(-2px);
+}
+
+.contact-map-panel {
+  display: flex;
+}
+
+.contact-map-frame {
+  position: relative;
+  width: 100%;
+  min-height: 440px;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid #dce5f0;
+  background: #eaf1f8;
+  box-shadow: inset 0 0 0 1px rgba(16, 41, 79, 0.04);
+}
+
+.contact-map-frame iframe {
+  width: 100%;
+  height: 100%;
+  min-height: 440px;
+  border: 0;
+  display: block;
+}
+
+.contact-map-badge {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(8px);
+  color: var(--navy);
+  border: 1px solid rgba(16, 41, 79, 0.10);
+  border-radius: 999px;
+  padding: 7px 13px;
+  font-size: 12px;
+  font-weight: 700;
+  box-shadow: 0 4px 14px rgba(16, 41, 79, 0.12);
+  pointer-events: none;
+}
+
+.contact-map-badge svg {
+  color: var(--red);
+}
+
+@media (max-width: 960px) {
+  .contact-location-card {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 32px;
+  }
+  .contact-map-frame,
+  .contact-map-frame iframe {
+    min-height: 340px;
+  }
+}
+
+@media (max-width: 600px) {
+  .contact-location-card {
+    margin-top: 22px;
+    padding: 24px 18px;
+    border-radius: 18px;
+  }
+  .contact-map-frame,
+  .contact-map-frame iframe {
+    min-height: 290px;
+  }
+  .contact-actions-bar {
+    flex-direction: column;
+  }
+  .contact-actions-bar > a {
+    justify-content: center;
+  }
+}
+
+/* ── Dedicated Contact Details Page (#/contact-us) ───────── */
+.contact-detail-page {
+  padding-top: 100px;
+  padding-bottom: 92px;
+  background: #fbfcfe;
+  min-height: 100vh;
+}
+
+.contact-page-hero {
+  margin-bottom: 36px;
+}
+
+.contact-page-hero .eyebrow {
+  margin-bottom: 14px;
+}
+
+.contact-page-hero h1 {
+  font-family: Manrope, Arial, sans-serif;
+  font-size: clamp(32px, 4vw, 48px);
+  font-weight: 800;
+  color: var(--navy);
+  letter-spacing: -0.03em;
+  line-height: 1.12;
+  margin: 0 0 14px;
+}
+
+.contact-page-hero h1 em {
+  font-style: normal;
+  color: var(--blue);
+}
+
+.contact-page-lead {
+  font-size: 16.5px;
+  line-height: 1.65;
+  color: var(--muted);
+  max-width: 660px;
+  margin: 0;
+}
+
+.contact-page-main {
+  margin-bottom: 64px;
+}
+
+.contact-location-card--page {
+  margin-top: 0;
+}
+
+.contact-map-frame--tall,
+.contact-map-frame--tall iframe {
+  min-height: 500px;
+}
+
+.contact-btn-whatsapp {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #25d366;
+  color: var(--white);
+  border-radius: 10px;
+  padding: 12px 18px;
+  font-size: 13.5px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.2s ease, transform 0.2s ease;
+  box-shadow: 0 8px 18px -6px rgba(37, 211, 102, 0.35);
+}
+
+.contact-btn-whatsapp:hover {
+  background: #1fb858;
+  transform: translateY(-2px);
+}
+
+.contact-departments-section {
+  margin-bottom: 16px;
+}
+
+.contact-departments-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.contact-dept-card {
+  background: var(--white);
+  border: 1.5px solid #e2eaf3;
+  border-radius: 20px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.25s ease, box-shadow 0.25s ease;
+  box-shadow: 0 4px 18px rgba(16, 41, 79, 0.04);
+}
+
+.contact-dept-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(28, 65, 125, 0.35);
+  box-shadow: 0 16px 34px -10px rgba(28, 65, 125, 0.14);
+}
+
+.contact-dept-top {
+  margin-bottom: 14px;
+}
+
+.contact-dept-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--blue);
+  background: #edf5fe;
+  border: 1px solid rgba(28, 65, 125, 0.14);
+  border-radius: 999px;
+  padding: 5px 12px;
+}
+
+.contact-dept-card h3 {
+  font-family: Manrope, Arial, sans-serif;
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--navy);
+  letter-spacing: -0.02em;
+  margin: 0 0 8px;
+}
+
+.contact-dept-card p {
+  font-size: 14.5px;
+  color: var(--muted);
+  line-height: 1.6;
+  margin: 0 0 18px;
+  flex: 1;
+}
+
+@media (max-width: 900px) {
+  .contact-departments-grid {
+    grid-template-columns: 1fr;
+  }
+  .contact-map-frame--tall,
+  .contact-map-frame--tall iframe {
+    min-height: 360px;
+  }
+}
+
+@media (max-width: 600px) {
+  .contact-detail-page {
+    padding-top: 84px;
+    padding-bottom: 64px;
+  }
+  .contact-dept-card {
+    padding: 22px 20px;
+  }
+  .contact-map-frame--tall,
+  .contact-map-frame--tall iframe {
+    min-height: 290px;
+  }
+}
+
 
 /* ── Sticky Stacking Product Portfolio Cards ──────────────── */
 .product-list {

@@ -22,20 +22,26 @@ export function useHashRoute() {
 
     if (section === 'products' && id) {
       const product = products.find((p) => p.id === id);
+      const brand = showcaseBrands.find((b) => b.id === id);
       if (product) {
-        return { kind: 'product', id, product };
+        return { kind: 'product', id, product, brand };
       }
     }
 
     if (section === 'brands' && id) {
       const brand = showcaseBrands.find((b) => b.id === id);
-      if (brand) {
-        return { kind: 'brand', id, brand };
+      const product = products.find((p) => p.id === id);
+      if (brand && product) {
+        return { kind: 'brand', id, brand, product };
       }
     }
 
     if (section === 'about-us') {
       return { kind: 'about' };
+    }
+
+    if (section === 'contact-us' || section === 'contact') {
+      return { kind: 'contact' };
     }
 
     // Default to homepage with section anchor if specified
@@ -49,7 +55,12 @@ export function useHashRoute() {
       const nextRoute = parseRoute(window.location.hash);
       setRoute(nextRoute);
 
-      if (nextRoute.kind === 'product' || nextRoute.kind === 'brand' || nextRoute.kind === 'about') {
+      if (
+        nextRoute.kind === 'product' ||
+        nextRoute.kind === 'brand' ||
+        nextRoute.kind === 'about' ||
+        nextRoute.kind === 'contact'
+      ) {
         window.scrollTo({ top: 0, behavior: 'instant' });
       } else if (nextRoute.section && nextRoute.section !== 'home') {
         // Allow DOM to settle before scrolling to anchor section
@@ -66,7 +77,12 @@ export function useHashRoute() {
 
     // Initial load scroll handling
     const initialRoute = parseRoute(window.location.hash);
-    if (initialRoute.kind === 'product' || initialRoute.kind === 'brand' || initialRoute.kind === 'about') {
+    if (
+      initialRoute.kind === 'product' ||
+      initialRoute.kind === 'brand' ||
+      initialRoute.kind === 'about' ||
+      initialRoute.kind === 'contact'
+    ) {
       window.scrollTo(0, 0);
     }
 

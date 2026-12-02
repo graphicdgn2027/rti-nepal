@@ -29,8 +29,8 @@ export function Navbar({ activeSection, isScrolled }) {
               activeSection === link.href.slice(1) ||
               (activeSection === 'about' && link.href === '#about') ||
               (activeSection === 'products' && link.href === '#products') ||
-              ((activeSection === 'partnership' || activeSection === 'contact') &&
-                (link.href === '#partnership' || link.href === '#contact'));
+              (activeSection === 'contact' && link.href === '#/contact-us') ||
+              (activeSection === 'partnership' && link.href === '#partnership');
 
             return (
               <a
@@ -44,7 +44,7 @@ export function Navbar({ activeSection, isScrolled }) {
             );
           })}
 
-          <Button variant="nav-cta" href="#contact" onClick={() => setIsOpen(false)}>
+          <Button variant="nav-cta" href="#/contact-us" onClick={() => setIsOpen(false)}>
             Get in Touch
           </Button>
         </nav>

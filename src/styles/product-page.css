@@ -210,12 +210,20 @@
 }
 
 .mag-standfirst {
-  font-size: 17px;
-  font-weight: 500;
-  line-height: 1.65;
-  color: #3b4e65;
+  font-size: 16.5px;
+  font-weight: 600;
+  line-height: 1.55;
+  color: var(--blue, #1c417d);
+  margin: 0 0 12px;
+  max-width: 560px;
+}
+
+.mag-about-body {
+  font-size: 14.5px;
+  line-height: 1.7;
+  color: var(--muted, #637186);
   margin: 0 0 24px;
-  max-width: 540px;
+  max-width: 560px;
 }
 
 .mag-meta-strip {
@@ -410,6 +418,48 @@
   color: var(--navy, #10294f);
   letter-spacing: -0.02em;
   margin: 8px 0 0;
+}
+
+/* ── Unified Segments + Range Spacing & Filter Reset ── */
+.mag-segments-wrap {
+  margin-bottom: 44px;
+}
+
+.mag-segments-wrap .brand-section-header h2 {
+  margin-top: 8px;
+}
+
+.mag-range-block {
+  padding-top: 12px;
+}
+
+.mag-range-head-row {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.mag-filter-reset {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #edf5fe;
+  color: var(--blue, #1c417d);
+  border: 1px solid rgba(28, 65, 125, 0.2);
+  border-radius: 999px;
+  padding: 7px 14px;
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.mag-filter-reset:hover {
+  background: var(--blue, #1c417d);
+  color: #ffffff;
+  border-color: var(--blue, #1c417d);
 }
 
 /* ── Editorial Product Range (Homepage Bento Soft-Gradient Style) ── */
